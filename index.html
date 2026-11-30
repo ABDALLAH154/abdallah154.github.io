@@ -1,0 +1,156 @@
+<!DOCTYPE html>
+<html lang="ar" dir="rtl">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<title>عبدالله السيد رجب | IT Support</title>
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=IBM+Plex+Sans+Arabic:wght@400;500;700&display=swap">
+<style>
+:root{
+  box-sizing:border-box;padding-top:env(safe-area-inset-top,0px);padding-bottom:env(safe-area-inset-bottom,0px);
+  --bg:#f3f6f8;--surface:#ffffff;--ink:#12263a;--muted:#546577;--line:#d5dde4;
+  --blue:#1f5fd0;--blue-soft:#e3ecfb;--amber:#a86200;--amber-soft:#fdf0d8;--green:#1e7a52;--green-soft:#dff3e9;
+}
+@media (prefers-color-scheme:dark){
+  :root:not([data-theme="light"]){
+    color-scheme:dark;
+    --bg:#0e1a26;--surface:#15273a;--ink:#e8eef4;--muted:#9fb1c2;--line:#27405a;
+    --blue:#7fb0ff;--blue-soft:#1b3557;--amber:#f0b95a;--amber-soft:#3a2d12;--green:#6fd6a6;--green-soft:#173a2c;
+  }
+}
+:root[data-theme="dark"]{
+  color-scheme:dark;
+  --bg:#0e1a26;--surface:#15273a;--ink:#e8eef4;--muted:#9fb1c2;--line:#27405a;
+  --blue:#7fb0ff;--blue-soft:#1b3557;--amber:#f0b95a;--amber-soft:#3a2d12;--green:#6fd6a6;--green-soft:#173a2c;
+}
+html{scroll-padding-top:env(safe-area-inset-top,0px);scroll-behavior:smooth}
+*{box-sizing:border-box}
+body{margin:0;background:var(--bg);color:var(--ink);font-family:"IBM Plex Sans Arabic",Tahoma,"Segoe UI",sans-serif;line-height:1.8;font-size:17px}
+a{color:var(--blue)}
+:focus-visible{outline:3px solid var(--blue);outline-offset:3px}
+.wrap{max-width:880px;margin:0 auto;padding:0 20px}
+header.top{display:flex;justify-content:space-between;align-items:center;padding:22px 0;gap:12px;flex-wrap:wrap}
+.brand{font-weight:700}
+nav a{margin-inline-start:18px;color:var(--muted);text-decoration:none;font-size:15px}
+nav a:hover{color:var(--ink)}
+.hero{padding:36px 0 56px;display:grid;gap:32px;grid-template-columns:1fr}
+
+h1{font-size:clamp(34px,6vw,54px);line-height:1.25;margin:0 0 14px;font-weight:700}
+.lead{color:var(--muted);margin:0 0 24px;max-width:34em}
+.btn{display:inline-block;padding:11px 22px;border-radius:8px;background:var(--blue);color:var(--bg);font-weight:700;text-decoration:none}
+.btn.alt{background:transparent;color:var(--ink);border:1px solid var(--line);margin-inline-start:8px}
+.ticket{background:var(--surface);border:1px solid var(--line);border-radius:12px;overflow:hidden}
+.ticket .row{padding:16px 20px}
+.ticket .row+.row{border-top:1px dashed var(--line)}
+.tag{display:inline-block;font-size:13px;font-weight:700;padding:1px 12px;border-radius:99px;margin-bottom:6px}
+.tag.open{background:var(--amber-soft);color:var(--amber)}
+.tag.done{background:var(--green-soft);color:var(--green)}
+.ticket p{margin:0;font-size:15.5px}
+.ticket .cap{font-size:13px;color:var(--muted);padding:8px 20px;border-top:1px solid var(--line)}
+section{padding:44px 0;border-top:1px solid var(--line)}
+h2{font-size:28px;margin:0 0 6px}
+.sub{color:var(--muted);margin:0 0 26px}
+.skills{display:grid;gap:14px;grid-template-columns:repeat(auto-fit,minmax(230px,1fr))}
+.box{background:var(--surface);border:1px solid var(--line);border-radius:10px;padding:18px 20px}
+.box h3{margin:0 0 8px;font-size:18px}
+.box ul{margin:0;padding-inline-start:20px;color:var(--muted)}
+.jobs{display:grid;gap:14px}
+.job{background:var(--surface);border:1px solid var(--line);border-radius:10px;padding:20px;border-inline-start:5px solid var(--line)}
+.job.now{border-inline-start-color:var(--blue)}
+.job h3{margin:0}
+.job .meta{color:var(--muted);font-size:15px;margin:2px 0 10px}
+.job ul{margin:0;padding-inline-start:20px;color:var(--muted)}
+.chips span{display:inline-block;background:var(--blue-soft);color:var(--blue);font-size:13.5px;padding:0 10px;border-radius:6px;margin:0 0 6px 6px}
+details{background:var(--surface);border:1px solid var(--line);border-radius:10px;padding:14px 20px;margin-bottom:10px}
+summary{cursor:pointer;font-weight:700}
+details ol{margin:12px 0 4px;padding-inline-start:22px;color:var(--muted)}
+.certs{display:flex;flex-wrap:wrap;gap:10px}
+.certs div{background:var(--surface);border:1px solid var(--line);border-radius:8px;padding:10px 16px}
+.certs small{display:block;color:var(--muted)}
+.edu{display:grid;gap:14px;grid-template-columns:repeat(auto-fit,minmax(260px,1fr));margin-top:14px}
+footer{padding:44px 0 56px;border-top:1px solid var(--line)}
+.contact{display:flex;flex-wrap:wrap;gap:12px 28px;margin-top:14px}
+.ltr{direction:ltr;unicode-bidi:embed}
+</style>
+</head>
+<body>
+<div class="wrap">
+  <header class="top">
+    <div class="brand">عبدالله السيد رجب</div>
+    <nav aria-label="الأقسام">
+      <a href="#skills">المهارات</a><a href="#experience">الخبرة</a><a href="#kb">حلول المشاكل</a><a href="#certs">الشهادات</a><a href="#contact">تواصل</a>
+    </nav>
+  </header>
+
+  <main>
+    <div class="hero">
+      <div>
+        <h1>IT Support<br>شبكات وCCTV وأنظمة</h1>
+        <p class="lead">أنا عبدالله، خريج بكالوريوس الفيزياء وعلوم الحاسب من جامعة الزقازيق، وحاصل على CCNA وMCSA Windows Server. شغال حاليًا Help Desk في العاشر من رمضان، وبركّب وأصلّح شبكات LAN وكاميرات المراقبة (Analog وIP).</p>
+        <a class="btn" href="#experience">شوف خبرتي</a><a class="btn alt" href="#contact">كلّمني</a>
+      </div>
+    </div>
+
+    <section id="skills">
+      <h2>المهارات</h2>
+      <p class="sub">اللي بشتغل عليه في الدعم والشبكات وكاميرات المراقبة.</p>
+      <div class="skills">
+        <div class="box"><h3>الشبكات</h3><ul><li>TCP/IP وSubnetting وNAT وACLs</li><li>VLANs وTrunking وEtherChannel</li><li>OSPF وEIGRP وBGP</li><li>STP/RSTP وHSRP وPort Security</li><li>Cisco IOS</li></ul></div>
+        <div class="box"><h3>الأنظمة</h3><ul><li>Windows Server وActive Directory</li><li>Group Policy وWSUS</li><li>DNS وDHCP وFile/Print Server</li><li>Microsoft 365 Admin Center</li></ul></div>
+        <div class="box"><h3>كاميرات المراقبة CCTV</h3><ul><li>Analog (HD-TVI/AHD) وIP</li><li>DVR/NVR وRemote Viewing</li><li>كابلات Coaxial/BNC وUTP وPoE</li><li>Hikvision وDahua</li></ul></div>
+        <div class="box"><h3>الدعم والصيانة</h3><ul><li>تجميع وصيانة الكمبيوتر</li><li>تثبيت الويندوز والتعريفات</li><li>الطابعات وإزالة الفيروسات</li><li>AnyDesk وTeamViewer</li></ul></div>
+      </div>
+    </section>
+
+    <section id="experience">
+      <h2>الخبرة العملية</h2>
+      <p class="sub">من الأحدث للأقدم.</p>
+      <div class="jobs">
+        <div class="job now"><h3>IT Support / Help Desk</h3><div class="meta">Wear Engineering، العاشر من رمضان | مايو 2026 – الآن</div>
+          <ul><li>تركيب وإعداد وصيانة شبكات LAN: راوترات وسويتشات وطابعات وأجهزة.</li><li>تركيب كاميرات Analog وIP (Hikvision / Dahua) وضبط التسجيل وكشف الحركة والمشاهدة عن بعد لموقع واحد بـ 9 كاميرات.</li><li>تشخيص أعطال الشبكة والكاميرات (فقد الإشارة، الباور، الكابلات) لتقليل التوقف.</li><li>صيانة وترقية الأجهزة وتثبيت الأنظمة وإزالة الفيروسات.</li><li>دعم المستخدمين وتوثيق المشاكل المتكررة وحلولها.</li></ul></div>
+        <div class="job"><h3>Medical Laboratory Chemist</h3><div class="meta">Al Mokhtabar Labs، العاشر من رمضان | يناير 2026 – مايو 2026</div>
+          <ul><li>تحاليل كيمياء حيوية وأمراض الدم والأمصال، ومراقبة الجودة وصيانة أجهزة المعمل.</li></ul></div>
+        <div class="job"><h3>Sales Engineer، ماكينات صناعية</h3><div class="meta">Fab Tech Co.، العاشر من رمضان | 2025</div>
+          <ul><li>بيع ماكينات Fiber Laser وضغط وثني المعادن لعملاء صناعيين.</li><li>تحديد احتياج العميل واقتراح الحل الفني وإعداد عروض الأسعار والتفاوض حتى الإغلاق.</li><li>التنسيق مع فرق الفنيين والخدمة للتركيب.</li></ul></div>
+        <div class="job"><h3>Mobile and Computer Repair Technician</h3><div class="meta">Smart Tech Shop، العاشر من رمضان | فبراير 2023 – مايو 2024</div>
+          <ul><li>تشخيص وإصلاح الموبايلات (هاردوير وسوفتوير) والتحديث والنسخ الاحتياطي.</li><li>نصح العملاء وإدارة المخزون وتسجيل الإصلاحات.</li></ul></div>
+      </div>
+    </section>
+
+    <section id="kb">
+      <h2>حلول مشاكل شائعة</h2>
+      <p class="sub">خطوات بسيطة لمشاكل بتتكرر. اضغط على المشكلة تشوف الحل.</p>
+      <details><summary>الويندوز بيهنج أو مش بيشتغل صح (تثبيت نسخة جديدة)</summary><ol><li>انسخ بيانات المستخدم المهمة (Documents وDesktop والصور) على فلاشة أو هارد خارجي قبل أي حاجة.</li><li>جهّز فلاشة Bootable بنسخة ويندوز سليمة.</li><li>ادخل على الـ BIOS واختار الإقلاع من الفلاشة، وافرمت قسم النظام وثبّت النسخة الجديدة.</li><li>ثبّت التعريفات (Drivers) والتحديثات والبرامج المطلوبة، ورجّع البيانات.</li><li>سلّم الجهاز للمستخدم بعد ما تتأكد إن كل حاجة شغالة.</li></ol></details>
+      <details><summary>الجهاز بيعمل ريستارت أو شاشة سودا بسبب الرامات</summary><ol><li>افصل الكهرباء وافتح الجهاز، وشيل شريحة الرام.</li><li>نضّف الأطراف الدهبية بممحاة نضيفة أو مادة تنظيف إلكترونيات، وانفخ التراب من الـ Slot.</li><li>ركّب الرام تاني بحيث تثبت كويس، وجرّب كل شريحة لوحدها وفي Slot مختلف.</li><li>شغّل أداة Windows Memory Diagnostic أو MemTest86 للتأكد من سلامتها.</li><li>لو الشريحة لسه فيها عطل، بدّلها بجديدة.</li></ol></details>
+      <details><summary>كاميرا مفيهاش صورة على الـ DVR</summary><ol><li>اتأكد إن الكاميرا واصلها باور (لمبة الـ IR أو مصدر الطاقة).</li><li>افحص كابل الـ BNC أو الـ UTP والموصلات من الطرفين.</li><li>جرّب الكاميرا على قناة تانية في الـ DVR.</li><li>لو IP، اتأكد من الـ PoE ومن عنوان الـ IP للكاميرا.</li></ol></details>
+      <details><summary>الإنترنت متصل لكن المواقع مش بتفتح</summary><ol><li>جرّب ping لـ 8.8.8.8 للتأكد من وجود اتصال.</li><li>لو نجح، المشكلة في DNS: نفّذ ipconfig /flushdns.</li><li>غيّر الـ DNS مؤقتًا لـ 8.8.8.8 وجرّب تاني.</li></ol></details>
+      <details><summary>الطابعة مش بتطبع</summary><ol><li>اتأكد إن الطابعة شغالة ومتوصلة بالشبكة أو الكابل.</li><li>امسح أي مهام عالقة في قائمة الطباعة.</li><li>أعد تشغيل خدمة Print Spooler.</li><li>لو لسه، احذف الطابعة وثبّت التعريف من جديد.</li></ol></details>
+    </section>
+
+    <section id="certs">
+      <h2>الشهادات والتعليم</h2>
+      <p class="sub">&nbsp;</p>
+      <div class="certs">
+        <div>Cisco CCNA (200-301)<small>2026</small></div>
+        <div>Cisco CCNP Enterprise<small>ENCOR 350-401</small></div>
+        <div>MCSA: Windows Server 2016<small>Microsoft، 2019</small></div>
+      </div>
+      <div class="edu">
+        <div class="box"><h3>التعليم</h3>بكالوريوس الفيزياء وعلوم الحاسب، جامعة الزقازيق، تخرج سبتمبر 2023.</div>
+        <div class="box"><h3>اللغات</h3>العربية: لغة أم<br>الإنجليزية: جيد</div>
+      </div>
+    </section>
+  </main>
+
+  <footer id="contact">
+    <h2>تواصل معايا</h2>
+    <p class="sub">متاح لوظيفة دعم فني أو شبكات.</p>
+    <div class="contact">
+      <a class="ltr" href="mailto:abdallah20012002@outlook.com">abdallah20012002@outlook.com</a>
+      <a class="ltr" href="tel:+201011855836">+20 101 185 5836</a>
+      <span>العاشر من رمضان، مصر</span>
+    </div>
+  </footer>
+</div>
+</body>
+</html>
